@@ -92,19 +92,19 @@ All hypotheses tested with statistical significance (p-value ≈ 0.000000).
 
 ### H1: Free games get more reviews
 - **Visualization**: Grouped bar chart (Free vs Paid)
-- **Result**: ✅ Confirmed
+- **Result**:  Confirmed
   - Free games mean reviews: 9,101
   - Paid games mean reviews: 8,592
 
 ### H2: Discounted games have higher ratings
 - **Visualization**: Grouped bar chart (No Discount vs Discounted)
-- **Result**: ✅ Confirmed
+- **Result**:  Confirmed
   - Discounted games average positive rate: 84.18%
   - Non-discounted games average positive rate: 80.70%
 
 ### H3: New releases have lower ratings
 - **Visualization**: Grouped bar chart (New vs Old release)
-- **Result**: ✅ Confirmed
+- **Result**:  Confirmed
   - New games average positive rate: 77.56%
   - Older games average positive rate: 82.55%
 
@@ -164,35 +164,3 @@ Action genres dominate the catalog:
 3. **Quality ≠ Price**: Engagement velocity shows newer games can outperform older titles when normalized by time; Early Access games often peak quickly post-launch
 4. **Genre Leaders**: Action (1,847 games) and Indie (2,134 games) dominate the catalog; Sports titles have the highest positive rate (88.1%)
 5. **Cross-Platform Advantage**: Multi-platform games have higher average review counts, indicating more established/popular studios support both Windows and Mac
-
----
-
-## Example Code Snippet
-```python
-import pandas as pd
-import numpy as np
-import matplotlib.pyplot as plt
-import seaborn as sns
-from scipy import stats
-
-df = pd.read_csv("steam_cleaned.csv")
-
-# Descriptive statistics
-numeric_cols = df.select_dtypes(include=np.number)
-desc = numeric_cols.describe()
-median = numeric_cols.median()
-mode = numeric_cols.mode().iloc[0]
-std = numeric_cols.std()
-q1 = numeric_cols.quantile(0.25)
-q3 = numeric_cols.quantile(0.75)
-
-summary = pd.DataFrame({
-    "median": median,
-    "mode": mode,
-    "mean": numeric_cols.mean(),
-    "std": std,
-    "Q1": q1,
-    "Q3": q3
-})
-print(summary)
-```
