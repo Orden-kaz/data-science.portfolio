@@ -6,7 +6,10 @@
 - **Data Analysis**: pandas, NumPy, statsmodels, scikit-learn
 - **Data Visualization**: Matplotlib, Seaborn, Plotly
 - **Tools & Methods**: Git, Jupyter Notebook, linear regression, regularization methods
-
+## Projects
+- Steam Store Data Analysis (team, my role: visualization)
+- LoveRead Book Circulation Analysis (individual)
+- Ozon Electronics Price Analysis (team, my role: feature engineering)
 ## Education & Achievements
 - SDU University, Data Science Major, 2024 - Present
 ## Work Experience
