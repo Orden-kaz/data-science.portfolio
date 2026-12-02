@@ -10,8 +10,8 @@
 ## Education & Achievements
 - SDU University, Data Science Major, 2024 - Present
 ## Work Experience
-- Data Analyst Intern "TEE Kazakstan Energy", 202X | Focused on business data analysis and statistical modeling with Python and SQL
-- Year 2026 6-9 months
+- Data Analyst Intern, TEE Kazakstan Energy (2026, 3 months)| Focused on business data analysis and statistical modeling with Python and SQL
+  
 
 ## Contact
 - Email:nurzanatorden@gmail.com
