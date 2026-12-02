@@ -1,5 +1,5 @@
 # Nurzhanat Orden
-> Junior student majoring in Statistics, focused on regression analysis and business data analytics. Proficient in using Python for data cleaning, statistical modeling, and visualization, with a passion for applying statistical methods to real-world business problems.
+> Interested in statistical analysis, machine learning, and business analytics. Skilled in Python for data cleaning, analysis, modeling, and visualization. Passionate about using data to solve real-world business problems.
 
 ## Skills
 - **Programming Languages**: Python, SQL
