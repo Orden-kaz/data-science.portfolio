@@ -15,8 +15,9 @@
 | NYC School Food Report | Exploratory data analysis on campus food service data, examining variable distributions and correlations | [View Project](./project3-school-food) |
 
 ## Education & Achievements
-- SDU University, Statistics Major, 2024 - Present
-- 
+- SDU University, Data Science Major, 2024 - Present
+## Work Experience
+- Data Analyst Intern "TEE Kazakstan Energy", 202X | Focused on business data analysis and statistical modeling with Python and SQL
 
 ## Contact
 - Email:nurzanatorden@gmail.com
