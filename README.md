@@ -14,5 +14,4 @@
 
 ## Contact
 - Email:nurzanatorden@gmail.com
-- LinkedIn: linkedin.com/in/yourname
 
