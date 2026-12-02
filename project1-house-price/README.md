@@ -1,4 +1,4 @@
-# Project 1: House Price Prediction
+# Project 1: Steam store data analysis
 
 ## 1. Question
 This project aims to identify the key factors affecting Boston housing prices and build statistical models to predict unit housing prices, providing quantitative reference for real estate valuation.
