@@ -6,7 +6,7 @@
 - **Data Analysis**: pandas, NumPy, statsmodels, scikit-learn
 - **Data Visualization**: Matplotlib, Seaborn, Plotly
 - **Tools & Methods**: Git, Jupyter Notebook, linear regression, regularization methods
-- 
+
 ## Education & Achievements
 - SDU University, Data Science Major, 2024 - Present
 ## Work Experience
