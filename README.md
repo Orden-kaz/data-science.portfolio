@@ -10,8 +10,7 @@
 ## Projects
 | Project Name | Description | Link |
 |--------------|-------------|------|
-| House Price Prediction |Group project for SDS 106: Web scraping, data cleaning, EDA, and popularity prediction on 10,000 Steam Store games.
- | [View Project](./project1-house-price) |
+| House Price Prediction |Group project for SDS 106: Web scraping, data cleaning, EDA, and popularity prediction on 10,000 Steam Store games.| [View Project](./project1-house-price) |
 | Loan Default Analysis | Analyze key drivers of loan default with logistic regression and identify core risk indicators | [View Project](./project2-loan-default) |
 | NYC School Food Report | Exploratory data analysis on campus food service data, examining variable distributions and correlations | [View Project](./project3-school-food) |
 
